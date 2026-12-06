@@ -1,0 +1,69 @@
+﻿role_category,skill,n_postings,n_role_postings,pct_of_role_postings
+AI Engineer,LLM,2239,4799,46.7
+AI Engineer,Machine Learning,1832,4799,38.2
+AI Engineer,RAG,911,4799,19.0
+AI Engineer,Generative AI,689,4799,14.4
+AI Engineer,MLOps,220,4799,4.6
+AI Engineer,NLP,175,4799,3.6
+AI Engineer,Deep Learning,151,4799,3.1
+AI Engineer,Computer Vision,143,4799,3.0
+Computer Vision Engineer,Computer Vision,122,144,84.7
+Computer Vision Engineer,Machine Learning,84,144,58.3
+Computer Vision Engineer,Deep Learning,52,144,36.1
+Computer Vision Engineer,MLOps,11,144,7.6
+Computer Vision Engineer,LLM,6,144,4.2
+Computer Vision Engineer,Generative AI,6,144,4.2
+Computer Vision Engineer,NLP,1,144,0.7
+Data Engineer,Machine Learning,515,1742,29.6
+Data Engineer,LLM,281,1742,16.1
+Data Engineer,Generative AI,105,1742,6.0
+Data Engineer,RAG,79,1742,4.5
+Data Engineer,MLOps,74,1742,4.2
+Data Engineer,Computer Vision,26,1742,1.5
+Data Engineer,NLP,21,1742,1.2
+Data Engineer,Deep Learning,10,1742,0.6
+Data Scientist,Machine Learning,821,1162,70.7
+Data Scientist,LLM,261,1162,22.5
+Data Scientist,Deep Learning,140,1162,12.0
+Data Scientist,NLP,117,1162,10.1
+Data Scientist,Generative AI,109,1162,9.4
+Data Scientist,MLOps,105,1162,9.0
+Data Scientist,RAG,53,1162,4.6
+Data Scientist,Computer Vision,39,1162,3.4
+Deep Learning Engineer,Deep Learning,25,28,89.3
+Deep Learning Engineer,Machine Learning,18,28,64.3
+Deep Learning Engineer,Computer Vision,17,28,60.7
+Deep Learning Engineer,MLOps,9,28,32.1
+Deep Learning Engineer,Generative AI,4,28,14.3
+Deep Learning Engineer,LLM,3,28,10.7
+Generative AI Engineer,LLM,473,691,68.5
+Generative AI Engineer,Machine Learning,341,691,49.3
+Generative AI Engineer,RAG,212,691,30.7
+Generative AI Engineer,Generative AI,183,691,26.5
+Generative AI Engineer,Deep Learning,65,691,9.4
+Generative AI Engineer,MLOps,55,691,8.0
+Generative AI Engineer,NLP,48,691,6.9
+Generative AI Engineer,Computer Vision,20,691,2.9
+Machine Learning Engineer,Machine Learning,1749,1831,95.5
+Machine Learning Engineer,LLM,745,1831,40.7
+Machine Learning Engineer,Deep Learning,508,1831,27.7
+Machine Learning Engineer,MLOps,391,1831,21.4
+Machine Learning Engineer,Generative AI,278,1831,15.2
+Machine Learning Engineer,NLP,241,1831,13.2
+Machine Learning Engineer,Computer Vision,237,1831,12.9
+Machine Learning Engineer,RAG,222,1831,12.1
+NLP Engineer,LLM,18,27,66.7
+NLP Engineer,NLP,14,27,51.9
+NLP Engineer,Machine Learning,14,27,51.9
+NLP Engineer,RAG,8,27,29.6
+NLP Engineer,Deep Learning,4,27,14.8
+NLP Engineer,MLOps,4,27,14.8
+NLP Engineer,Generative AI,2,27,7.4
+Research Scientist,Machine Learning,424,536,79.1
+Research Scientist,LLM,253,536,47.2
+Research Scientist,Deep Learning,186,536,34.7
+Research Scientist,Generative AI,78,536,14.6
+Research Scientist,Computer Vision,77,536,14.4
+Research Scientist,NLP,65,536,12.1
+Research Scientist,RAG,32,536,6.0
+Research Scientist,MLOps,18,536,3.4

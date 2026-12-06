@@ -1,0 +1,65 @@
+﻿country,skill,n_postings,n_country_postings,pct_of_country_postings
+Brazil,LLM,199,2601,7.65
+Brazil,Machine Learning,167,2601,6.42
+Brazil,Generative AI,118,2601,4.54
+Brazil,RAG,58,2601,2.23
+Brazil,MLOps,32,2601,1.23
+Brazil,Deep Learning,17,2601,0.65
+Brazil,NLP,14,2601,0.54
+Brazil,Computer Vision,6,2601,0.23
+Canada,Machine Learning,750,7538,9.95
+Canada,LLM,576,7538,7.64
+Canada,Generative AI,253,7538,3.36
+Canada,RAG,161,7538,2.14
+Canada,NLP,90,7538,1.19
+Canada,MLOps,87,7538,1.15
+Canada,Deep Learning,53,7538,0.7
+Canada,Computer Vision,51,7538,0.68
+France,Machine Learning,359,3421,10.49
+France,LLM,327,3421,9.56
+France,Generative AI,144,3421,4.21
+France,RAG,87,3421,2.54
+France,MLOps,50,3421,1.46
+France,Deep Learning,46,3421,1.34
+France,Computer Vision,33,3421,0.96
+France,NLP,26,3421,0.76
+Germany,Machine Learning,539,6774,7.96
+Germany,LLM,417,6774,6.16
+Germany,Generative AI,262,6774,3.87
+Germany,RAG,84,6774,1.24
+Germany,Computer Vision,77,6774,1.14
+Germany,Deep Learning,53,6774,0.78
+Germany,MLOps,40,6774,0.59
+Germany,NLP,30,6774,0.44
+India,Machine Learning,1231,7672,16.05
+India,LLM,915,7672,11.93
+India,Generative AI,544,7672,7.09
+India,RAG,312,7672,4.07
+India,NLP,120,7672,1.56
+India,MLOps,106,7672,1.38
+India,Computer Vision,83,7672,1.08
+India,Deep Learning,69,7672,0.9
+Singapore,Machine Learning,353,2615,13.5
+Singapore,LLM,215,2615,8.22
+Singapore,Deep Learning,106,2615,4.05
+Singapore,RAG,68,2615,2.6
+Singapore,Generative AI,67,2615,2.56
+Singapore,Computer Vision,20,2615,0.76
+Singapore,MLOps,20,2615,0.76
+Singapore,NLP,12,2615,0.46
+United Kingdom,Machine Learning,1351,13171,10.26
+United Kingdom,LLM,887,13171,6.73
+United Kingdom,Generative AI,486,13171,3.69
+United Kingdom,RAG,171,13171,1.3
+United Kingdom,Deep Learning,165,13171,1.25
+United Kingdom,Computer Vision,136,13171,1.03
+United Kingdom,MLOps,111,13171,0.84
+United Kingdom,NLP,79,13171,0.6
+United States,Machine Learning,12840,162467,7.9
+United States,LLM,8494,162467,5.23
+United States,Generative AI,3649,162467,2.25
+United States,Computer Vision,3631,162467,2.23
+United States,RAG,1527,162467,0.94
+United States,Deep Learning,1214,162467,0.75
+United States,MLOps,752,162467,0.46
+United States,NLP,720,162467,0.44

@@ -1,0 +1,33 @@
+
+skills:
+  - {name: Python,        category: language,      pattern: '(?i)\bpython\b'}
+  - {name: SQL,           category: language,      pattern: '(?i)\bsql\b'}
+  - {name: Java,          category: language,      pattern: '(?i)\bjava\b(?!\s?script)'}
+  - {name: C++,           category: language,      pattern: '(?i)(?<![a-z0-9+])c\+\+'}
+  - {name: Scala,         category: language,      pattern: '(?i)\bscala\b'}
+
+  - {name: TensorFlow,    category: ml_framework,  pattern: '(?i)\btensor\s?flow\b'}
+  - {name: PyTorch,       category: ml_framework,  pattern: '(?i)\bpy\s?torch\b'}
+  - {name: Scikit-learn,  category: ml_framework,  pattern: '(?i)\bscikit[\s-]?learn\b|\bsklearn\b'}
+  - {name: Pandas,        category: data_library,  pattern: '(?i)\bpandas\b'}
+  - {name: NumPy,         category: data_library,  pattern: '(?i)\bnumpy\b'}
+
+  - {name: AWS,           category: cloud,         pattern: '(?i)\baws\b|\bamazon web services\b'}
+  - {name: Azure,         category: cloud,         pattern: '(?i)\bazure\b'}
+  - {name: GCP,           category: cloud,         pattern: '\bGCP\b|(?i:\bgoogle cloud\b)'}
+  - {name: Docker,        category: devops,        pattern: '(?i)\bdocker\b'}
+  - {name: Kubernetes,    category: devops,        pattern: '(?i)\bkubernetes\b|\bk8s\b'}
+
+  - {name: Spark,         category: big_data,      pattern: '(?i)\bpyspark\b|\bapache spark\b|\bspark sql\b|\bdatabricks\b'}
+  - {name: Hadoop,        category: big_data,      pattern: '(?i)\bhadoop\b'}
+  - {name: Kafka,         category: big_data,      pattern: '(?i)\bkafka\b'}
+
+  - {name: Artificial Intelligence, category: ai_technology, generic: true, pattern: '\bAI\b|(?i:\bartificial intelligence\b)'}
+  - {name: Machine Learning,        category: ai_technology, pattern: '\bML\b|(?i:\bmachine[\s-]learning\b)'}
+  - {name: Deep Learning,           category: ai_technology, pattern: '(?i)\bdeep[\s-]learning\b'}
+  - {name: NLP,                     category: ai_technology, pattern: '(?i)\bnlp\b|\bnatural language (?:processing|understanding)\b'}
+  - {name: Computer Vision,         category: ai_technology, pattern: '(?i)\bcomputer vision\b'}
+  - {name: Generative AI,           category: ai_technology, pattern: '(?i)\bgenerative\s+(?:ai|artificial intelligence)\b|\bgen[\s-]?ai\b'}
+  - {name: LLM,                     category: ai_technology, pattern: '(?i)\bllms?\b|\blarge language models?\b'}
+  - {name: RAG,                     category: ai_technology, pattern: '\bRAG\b|(?i:\bretrieval[\s-]augmented\b)'}
+  - {name: MLOps,                   category: ai_technology, pattern: '(?i)\bmlops\b|\bml\s?ops\b'}

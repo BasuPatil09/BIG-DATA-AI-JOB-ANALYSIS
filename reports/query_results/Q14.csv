@@ -1,0 +1,7 @@
+﻿employment_type_std,n_valid_salaries,avg_salary_usd,median_salary_usd
+Full-time,33065,161349.0,156670.0
+Part-time,2182,63310.0,48880.0
+Unknown,1222,77359.0,57500.0
+Contract/Temporary,1196,148132.0,114400.0
+Other,1170,108345.0,89560.0
+Internship,263,63171.0,60320.0

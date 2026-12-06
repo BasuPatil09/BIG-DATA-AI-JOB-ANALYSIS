@@ -1,0 +1,16 @@
+﻿skill,skill_category,n_postings,pct_of_postings_with_description
+Python,language,34551,12.79
+Machine Learning,ai_technology,22646,8.39
+AWS,cloud,19543,7.24
+SQL,language,18110,6.71
+LLM,ai_technology,15856,5.87
+Kubernetes,devops,12159,4.5
+GCP,cloud,11312,4.19
+Azure,cloud,10624,3.93
+C++,language,8503,3.15
+Java,language,7870,2.91
+Generative AI,ai_technology,7155,2.65
+Docker,devops,6972,2.58
+Computer Vision,ai_technology,4557,1.69
+Spark,big_data,4330,1.6
+Kafka,big_data,3702,1.37

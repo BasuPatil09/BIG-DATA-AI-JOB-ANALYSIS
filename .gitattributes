@@ -1,0 +1,6 @@
+# Keep line endings stable across Windows and Linux (config.yaml had mixed CRLF/LF).
+* text=auto
+*.py text eol=lf
+*.yaml text eol=lf
+*.csv text eol=lf
+*.sql text eol=lf

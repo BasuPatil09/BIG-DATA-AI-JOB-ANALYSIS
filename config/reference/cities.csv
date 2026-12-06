@@ -1,0 +1,567 @@
+alias,city,country
+aachen,Aachen,Germany
+aarhus,Aarhus,Denmark
+aberdeen,Aberdeen,United Kingdom
+abu dhabi,Abu Dhabi,United Arab Emirates
+abuja,Abuja,Nigeria
+accra,Accra,Ghana
+addis ababa,Addis Ababa,Ethiopia
+adelaide,Adelaide,Australia
+ahmedabad,Ahmedabad,India
+alameda,Alameda,United States
+albuquerque,Albuquerque,United States
+alexandria,Alexandria,United States
+almaty,Almaty,Kazakhstan
+amman,Amman,Jordan
+amsterdam,Amsterdam,Netherlands
+anchorage,Anchorage,United States
+ankara,Ankara,Turkey
+ann arbor,Ann Arbor,United States
+antwerp,Antwerp,Belgium
+arlington,Arlington,United States
+astana,Astana,Kazakhstan
+athens,Athens,Greece
+atlanta,Atlanta,United States
+auckland,Auckland,New Zealand
+austin,Austin,United States
+baku,Baku,Azerbaijan
+bali,Bali,Indonesia
+baltimore,Baltimore,United States
+bandung,Bandung,Indonesia
+bangalore,Bengaluru,India
+bangaluru,Bengaluru,India
+bangkok,Bangkok,Thailand
+barcelona,Barcelona,Spain
+barranquilla,Barranquilla,Colombia
+basel,Basel,Switzerland
+bath,Bath,United Kingdom
+bay area,San Francisco,United States
+beer sheva,Beer Sheva,Israel
+beijing,Beijing,China
+beirut,Beirut,Lebanon
+belfast,Belfast,United Kingdom
+belgrade,Belgrade,Serbia
+bellevue,Bellevue,United States
+belo horizonte,Belo Horizonte,Brazil
+bend,Bend,United States
+bengalore,Bengaluru,India
+bengaluru,Bengaluru,India
+bergen,Bergen,Norway
+berkeley,Berkeley,United States
+berlin,Berlin,Germany
+bern,Bern,Switzerland
+bethesda,Bethesda,United States
+beverly hills,Beverly Hills,United States
+bhubaneswar,Bhubaneswar,India
+bilbao,Bilbao,Spain
+birmingham,Birmingham,United Kingdom
+bogota,Bogota,Colombia
+bogota d.c.,Bogota,Colombia
+boise,Boise,United States
+bologna,Bologna,Italy
+bombay,Mumbai,India
+bonn,Bonn,Germany
+bordeaux,Bordeaux,France
+boston,Boston,United States
+bothell,Bothell,United States
+boulder,Boulder,United States
+braga,Braga,Portugal
+brampton,Brampton,Canada
+brasilia,Brasilia,Brazil
+brasov,Brasov,Romania
+bratislava,Bratislava,Slovakia
+bremen,Bremen,Germany
+brighton,Brighton,United Kingdom
+brisbane,Brisbane,Australia
+bristol,Bristol,United Kingdom
+brno,Brno,Czech Republic
+brooklyn,New York,United States
+brussel,Brussels,Belgium
+brussels,Brussels,Belgium
+bruxelles,Brussels,Belgium
+bucharest,Bucharest,Romania
+budapest,Budapest,Hungary
+buenos aires,Buenos Aires,Argentina
+buffalo,Buffalo,United States
+burbank,Burbank,United States
+burlington,Burlington,United States
+burnaby,Burnaby,Canada
+busan,Busan,South Korea
+cairo,Cairo,Egypt
+calcutta,Kolkata,India
+calgary,Calgary,Canada
+cali,Cali,Colombia
+cambridge,Cambridge,United Kingdom
+campbell,Campbell,United States
+campinas,Campinas,Brazil
+canberra,Canberra,Australia
+cape town,Cape Town,South Africa
+caracas,Caracas,Venezuela
+cardiff,Cardiff,United Kingdom
+casablanca,Casablanca,Morocco
+cdmx,Mexico City,Mexico
+cebu,Cebu,Philippines
+chandigarh,Chandigarh,India
+chandler,Chandler,United States
+charlotte,Charlotte,United States
+chattanooga,Chattanooga,United States
+chengdu,Chengdu,China
+chennai,Chennai,India
+chiang mai,Chiang Mai,Thailand
+chicago,Chicago,United States
+chittagong,Chittagong,Bangladesh
+christchurch,Christchurch,New Zealand
+cincinnati,Cincinnati,United States
+ciudad de mexico,Mexico City,Mexico
+cleveland,Cleveland,United States
+cluj,Cluj-Napoca,Romania
+cluj napoca,Cluj-Napoca,Romania
+cluj-napoca,Cluj-Napoca,Romania
+coimbatore,Coimbatore,India
+coimbra,Coimbra,Portugal
+cologne,Cologne,Germany
+colombo,Colombo,Sri Lanka
+columbus,Columbus,United States
+copenhagen,Copenhagen,Denmark
+cordoba,Cordoba,Argentina
+cork,Cork,Ireland
+coventry,Coventry,United Kingdom
+cracow,Krakow,Poland
+culver city,Culver City,United States
+cupertino,Cupertino,United States
+curitiba,Curitiba,Brazil
+cyberjaya,Cyberjaya,Malaysia
+d.c.,Washington,United States
+da nang,Da Nang,Vietnam
+dallas,Dallas,United States
+dammam,Dammam,Saudi Arabia
+dar es salaam,Dar es Salaam,Tanzania
+davao,Davao,Philippines
+dc,Washington,United States
+debrecen,Debrecen,Hungary
+delft,Delft,Netherlands
+delhi,Delhi,India
+delhi ncr,Delhi,India
+den haag,The Hague,Netherlands
+denver,Denver,United States
+detroit,Detroit,United States
+dhaka,Dhaka,Bangladesh
+dnipro,Dnipro,Ukraine
+doha,Doha,Qatar
+dortmund,Dortmund,Germany
+dresden,Dresden,Germany
+dubai,Dubai,United Arab Emirates
+dublin,Dublin,Ireland
+durban,Durban,South Africa
+durham,Durham,United States
+dusseldorf,Dusseldorf,Germany
+edinburgh,Edinburgh,United Kingdom
+edmonton,Edmonton,Canada
+eindhoven,Eindhoven,Netherlands
+el segundo,El Segundo,United States
+emeryville,Emeryville,United States
+espoo,Espoo,Finland
+essen,Essen,Germany
+eugene,Eugene,United States
+faridabad,Faridabad,India
+firenze,Florence,Italy
+florence,Florence,Italy
+florianopolis,Florianopolis,Brazil
+fort worth,Fort Worth,United States
+foster city,Foster City,United States
+frankfurt,Frankfurt,Germany
+fremont,Fremont,United States
+fukuoka,Fukuoka,Japan
+galway,Galway,Ireland
+gdansk,Gdansk,Poland
+geneva,Geneva,Switzerland
+geneve,Geneva,Switzerland
+genoa,Genoa,Italy
+ghaziabad,Ghaziabad,India
+ghent,Ghent,Belgium
+giza,Giza,Egypt
+glasgow,Glasgow,United Kingdom
+gold coast,Gold Coast,Australia
+goteborg,Gothenburg,Sweden
+gothenburg,Gothenburg,Sweden
+graz,Graz,Austria
+greater san francisco,San Francisco,United States
+grenoble,Grenoble,France
+groningen,Groningen,Netherlands
+guadalajara,Guadalajara,Mexico
+guangzhou,Guangzhou,China
+guatemala city,Guatemala City,Guatemala
+guayaquil,Guayaquil,Ecuador
+guelph,Guelph,Canada
+guildford,Guildford,United Kingdom
+gurgaon,Gurugram,India
+gurugram,Gurugram,India
+haifa,Haifa,Israel
+halifax,Halifax,Canada
+hamburg,Hamburg,Germany
+hamilton,Hamilton,Canada
+hangzhou,Hangzhou,China
+hanoi,Hanoi,Vietnam
+hanover,Hanover,Germany
+hartford,Hartford,United States
+hcmc,Ho Chi Minh City,Vietnam
+helsinki,Helsinki,Finland
+heredia,Heredia,Costa Rica
+herzliya,Herzliya,Israel
+ho chi minh,Ho Chi Minh City,Vietnam
+ho chi minh city,Ho Chi Minh City,Vietnam
+hoboken,Hoboken,United States
+hochiminh,Ho Chi Minh City,Vietnam
+hong kong,Hong Kong,Hong Kong
+honolulu,Honolulu,United States
+houston,Houston,United States
+hsinchu,Hsinchu,Taiwan
+hyderabad,Hyderabad,India
+iasi,Iasi,Romania
+incheon,Incheon,South Korea
+indianapolis,Indianapolis,United States
+indore,Indore,India
+innsbruck,Innsbruck,Austria
+irvine,Irvine,United States
+irving,Irving,United States
+islamabad,Islamabad,Pakistan
+istanbul,Istanbul,Turkey
+izmir,Izmir,Turkey
+jaipur,Jaipur,India
+jakarta,Jakarta,Indonesia
+jeddah,Jeddah,Saudi Arabia
+jersey city,Jersey City,United States
+jerusalem,Jerusalem,Israel
+johannesburg,Johannesburg,South Africa
+johor bahru,Johor Bahru,Malaysia
+kaec,King Abdullah Economic City,Saudi Arabia
+kampala,Kampala,Uganda
+kansas city,Kansas City,United States
+kaohsiung,Kaohsiung,Taiwan
+karachi,Karachi,Pakistan
+karlsruhe,Karlsruhe,Germany
+kathmandu,Kathmandu,Nepal
+katowice,Katowice,Poland
+kaunas,Kaunas,Lithuania
+kharkiv,Kharkiv,Ukraine
+kiev,Kyiv,Ukraine
+kigali,Kigali,Rwanda
+king abdullah economic city,King Abdullah Economic City,Saudi Arabia
+kirkland,Kirkland,United States
+kitchener,Kitchener,Canada
+kobenhavn,Copenhagen,Denmark
+kochi,Kochi,India
+kolkata,Kolkata,India
+koln,Cologne,Germany
+kosice,Kosice,Slovakia
+krakow,Krakow,Poland
+kuala lumpur,Kuala Lumpur,Malaysia
+kuwait city,Kuwait City,Kuwait
+kyiv,Kyiv,Ukraine
+kyoto,Kyoto,Japan
+lagos,Lagos,Nigeria
+lahore,Lahore,Pakistan
+las vegas,Las Vegas,United States
+lausanne,Lausanne,Switzerland
+leeds,Leeds,United Kingdom
+lehi,Lehi,United States
+leicester,Leicester,United Kingdom
+leipzig,Leipzig,Germany
+leuven,Leuven,Belgium
+lille,Lille,France
+lima,Lima,Peru
+limassol,Limassol,Cyprus
+limerick,Limerick,Ireland
+linz,Linz,Austria
+lisboa,Lisbon,Portugal
+lisbon,Lisbon,Portugal
+liverpool,Liverpool,United Kingdom
+ljubljana,Ljubljana,Slovenia
+lodz,Lodz,Poland
+london,London,United Kingdom
+long island city,New York,United States
+los angeles,Los Angeles,United States
+los angeles county,Los Angeles,United States
+los gatos,Los Gatos,United States
+louisville,Louisville,United States
+lucknow,Lucknow,India
+lugano,Lugano,Switzerland
+lund,Lund,Sweden
+luxembourg city,Luxembourg City,Luxembourg
+lviv,Lviv,Ukraine
+lyon,Lyon,France
+madison,Madison,United States
+madrid,Madrid,Spain
+makati,Makati,Philippines
+malaga,Malaga,Spain
+malmo,Malmo,Sweden
+manama,Manama,Bahrain
+manchester,Manchester,United Kingdom
+mandaluyong,Mandaluyong,Philippines
+manhattan,New York,United States
+manila,Manila,Philippines
+mannheim,Mannheim,Germany
+markham,Markham,Canada
+marseille,Marseille,France
+mclean,McLean,United States
+medellin,Medellin,Colombia
+melbourne,Melbourne,Australia
+memphis,Memphis,United States
+mendoza,Mendoza,Argentina
+menlo park,Menlo Park,United States
+merida,Merida,Mexico
+mesa,Mesa,United States
+metro manila,Manila,Philippines
+metzingen,Metzingen,Germany
+mexico city,Mexico City,Mexico
+mexico d.f.,Mexico City,Mexico
+miami,Miami,United States
+milan,Milan,Italy
+milano,Milan,Italy
+milpitas,Milpitas,United States
+milton keynes,Milton Keynes,United Kingdom
+minneapolis,Minneapolis,United States
+minsk,Minsk,Belarus
+mississauga,Mississauga,Canada
+mohali,Mohali,India
+mombasa,Mombasa,Kenya
+monterrey,Monterrey,Mexico
+montevideo,Montevideo,Uruguay
+montpellier,Montpellier,France
+montreal,Montreal,Canada
+moscow,Moscow,Russia
+mountain view,Mountain View,United States
+mumbai,Mumbai,India
+munchen,Munich,Germany
+munich,Munich,Germany
+mysuru,Mysuru,India
+nagoya,Nagoya,Japan
+nagpur,Nagpur,India
+nairobi,Nairobi,Kenya
+nanjing,Nanjing,China
+nantes,Nantes,France
+naples,Naples,Italy
+napoli,Naples,Italy
+nashville,Nashville,United States
+national capital region,Delhi,India
+navi mumbai,Mumbai,India
+ncr,Delhi,India
+neom,Neom,Saudi Arabia
+netanya,Netanya,Israel
+new delhi,Delhi,India
+new haven,New Haven,United States
+new orleans,New Orleans,United States
+new york,New York,United States
+new york city,New York,United States
+newcastle,Newcastle,United Kingdom
+nice,Nice,France
+nicosia,Nicosia,Cyprus
+noida,Noida,India
+nottingham,Nottingham,United Kingdom
+novi sad,Novi Sad,Serbia
+nuremberg,Nuremberg,Germany
+nurnberg,Nuremberg,Germany
+nyc,New York,United States
+oakland,Oakland,United States
+oakville,Oakville,Canada
+odense,Odense,Denmark
+odesa,Odesa,Ukraine
+oklahoma city,Oklahoma City,United States
+olathe,Olathe,United States
+orange county,Orange County,United States
+orlando,Orlando,United States
+osaka,Osaka,Japan
+oslo,Oslo,Norway
+ostrava,Ostrava,Czech Republic
+ottawa,Ottawa,Canada
+oulu,Oulu,Finland
+oxford,Oxford,United Kingdom
+oxnard,Oxnard,United States
+padua,Padua,Italy
+palma,Palma,Spain
+palo alto,Palo Alto,United States
+panama city,Panama City,Panama
+pangyo,Pangyo,South Korea
+paris,Paris,France
+pasadena,Pasadena,United States
+pasig,Pasig,Philippines
+penang,Penang,Malaysia
+perth,Perth,Australia
+petah tikva,Petah Tikva,Israel
+philadelphia,Philadelphia,United States
+phnom penh,Phnom Penh,Cambodia
+phoenix,Phoenix,United States
+phuket,Phuket,Thailand
+pittsburgh,Pittsburgh,United States
+plano,Plano,United States
+playa vista,Playa Vista,United States
+pleasanton,Pleasanton,United States
+plovdiv,Plovdiv,Bulgaria
+portland,Portland,United States
+porto,Porto,Portugal
+porto alegre,Porto Alegre,Brazil
+poznan,Poznan,Poland
+prague,Prague,Czech Republic
+praha,Prague,Czech Republic
+pretoria,Pretoria,South Africa
+princeton,Princeton,United States
+providence,Providence,United States
+provo,Provo,United States
+puebla,Puebla,Mexico
+pune,Pune,India
+quebec city,Quebec City,Canada
+queens,New York,United States
+queretaro,Queretaro,Mexico
+quezon city,Quezon City,Philippines
+quito,Quito,Ecuador
+ra'anana,Raanana,Israel
+raanana,Raanana,Israel
+rabat,Rabat,Morocco
+raleigh,Raleigh,United States
+ramat gan,Ramat Gan,Israel
+rawalpindi,Rawalpindi,Pakistan
+reading,Reading,United Kingdom
+recife,Recife,Brazil
+redmond,Redmond,United States
+redwood city,Redwood City,United States
+regina,Regina,Canada
+rehovot,Rehovot,Israel
+rennes,Rennes,France
+renton,Renton,United States
+reston,Reston,United States
+reykjavik,Reykjavik,Iceland
+richmond,Richmond,United States
+richmond hill,Richmond Hill,Canada
+riederich,Riederich,Germany
+riga,Riga,Latvia
+rio de janeiro,Rio de Janeiro,Brazil
+riyadh,Riyadh,Saudi Arabia
+rochester,Rochester,United States
+roma,Rome,Italy
+rome,Rome,Italy
+rosario,Rosario,Argentina
+rotterdam,Rotterdam,Netherlands
+sacramento,Sacramento,United States
+saigon,Ho Chi Minh City,Vietnam
+saint louis,St. Louis,United States
+saint petersburg,St. Petersburg,Russia
+saint-denis,Saint-Denis,France
+salem,Salem,United States
+salt lake city,Salt Lake City,United States
+salzburg,Salzburg,Austria
+sammamish,Sammamish,United States
+san antonio,San Antonio,United States
+san bruno,San Bruno,United States
+san carlos,San Carlos,United States
+san diego,San Diego,United States
+san francisco,San Francisco,United States
+san francisco bay area,San Francisco,United States
+san jose,San Jose,United States
+san juan,San Juan,Puerto Rico
+san mateo,San Mateo,United States
+san salvador,San Salvador,El Salvador
+santa barbara,Santa Barbara,United States
+santa clara,Santa Clara,United States
+santa monica,Santa Monica,United States
+santiago,Santiago,Chile
+santo domingo,Santo Domingo,Dominican Republic
+sao paulo,Sao Paulo,Brazil
+sapporo,Sapporo,Japan
+saskatoon,Saskatoon,Canada
+scotts valley,Scotts Valley,United States
+scottsdale,Scottsdale,United States
+seattle,Seattle,United States
+seoul,Seoul,South Korea
+sevilla,Seville,Spain
+seville,Seville,Spain
+sf,San Francisco,United States
+sf bay area,San Francisco,United States
+shanghai,Shanghai,China
+sharjah,Sharjah,United Arab Emirates
+sheffield,Sheffield,United Kingdom
+shenzhen,Shenzhen,China
+singapore,Singapore,Singapore
+slough,Slough,United Kingdom
+sofia,Sofia,Bulgaria
+south san francisco,South San Francisco,United States
+southampton,Southampton,United Kingdom
+split,Split,Croatia
+spokane,Spokane,United States
+st louis,St. Louis,United States
+st petersburg,St. Petersburg,Russia
+st-denis,Saint-Denis,France
+st. louis,St. Louis,United States
+st. petersburg,St. Petersburg,Russia
+stamford,Stamford,United States
+stavanger,Stavanger,Norway
+stockholm,Stockholm,Sweden
+strasbourg,Strasbourg,France
+stuttgart,Stuttgart,Germany
+sunnyvale,Sunnyvale,United States
+surabaya,Surabaya,Indonesia
+surat,Surat,India
+surrey,Surrey,Canada
+suzhou,Suzhou,China
+swansea,Swansea,United Kingdom
+sydney,Sydney,Australia
+syracuse,Syracuse,United States
+tacoma,Tacoma,United States
+taguig,Taguig,Philippines
+taichung,Taichung,Taiwan
+taipei,Taipei,Taiwan
+tallinn,Tallinn,Estonia
+tampa,Tampa,United States
+tampere,Tampere,Finland
+tartu,Tartu,Estonia
+tashkent,Tashkent,Uzbekistan
+tbilisi,Tbilisi,Georgia
+tel aviv,Tel Aviv,Israel
+tel aviv yafo,Tel Aviv,Israel
+tel aviv-yafo,Tel Aviv,Israel
+tel-aviv,Tel Aviv,Israel
+tempe,Tempe,United States
+the hague,The Hague,Netherlands
+thessaloniki,Thessaloniki,Greece
+thiruvananthapuram,Thiruvananthapuram,India
+tijuana,Tijuana,Mexico
+timisoara,Timisoara,Romania
+tokyo,Tokyo,Japan
+tokyo-to,Tokyo,Japan
+torino,Turin,Italy
+toronto,Toronto,Canada
+toulouse,Toulouse,France
+trondheim,Trondheim,Norway
+tucson,Tucson,United States
+tunis,Tunis,Tunisia
+turin,Turin,Italy
+turku,Turku,Finland
+uppsala,Uppsala,Sweden
+utrecht,Utrecht,Netherlands
+vadodara,Vadodara,India
+valencia,Valencia,Spain
+valletta,Valletta,Malta
+vancouver,Vancouver,Canada
+varna,Varna,Bulgaria
+vienna,Vienna,Austria
+vilnius,Vilnius,Lithuania
+visakhapatnam,Visakhapatnam,India
+walnut creek,Walnut Creek,United States
+warsaw,Warsaw,Poland
+washington,Washington,United States
+washington d.c.,Washington,United States
+washington dc,Washington,United States
+waterloo,Waterloo,Canada
+wellington,Wellington,New Zealand
+wien,Vienna,Austria
+wilmington,Wilmington,United States
+winnipeg,Winnipeg,Canada
+wroclaw,Wroclaw,Poland
+wuhan,Wuhan,China
+xi'an,Xi'an,China
+yangon,Yangon,Myanmar
+yerevan,Yerevan,Armenia
+yokohama,Yokohama,Japan
+zagreb,Zagreb,Croatia
+zaragoza,Zaragoza,Spain
+zug,Zug,Switzerland
+zurich,Zurich,Switzerland

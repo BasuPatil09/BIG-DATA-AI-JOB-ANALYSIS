@@ -1,0 +1,40 @@
+﻿company_id,company_name,role_category,n_postings,pct_of_company_ai_postings
+10xteam,10xteam,Other AI/Data,79,62.7
+10xteam,10xteam,AI Engineer,40,31.7
+10xteam,10xteam,Research Scientist,4,3.2
+10xteam,10xteam,Machine Learning Engineer,2,1.6
+10xteam,10xteam,Data Scientist,1,0.8
+agency,Agency,AI Engineer,566,75.4
+agency,Agency,Other AI/Data,179,23.8
+agency,Agency,Computer Vision Engineer,3,0.4
+agency,Agency,Data Scientist,1,0.1
+agency,Agency,Generative AI Engineer,1,0.1
+agency,Agency,Machine Learning Engineer,1,0.1
+anthropic,Anthropic,AI Engineer,50,41.7
+anthropic,Anthropic,Other AI/Data,28,23.3
+anthropic,Anthropic,Non-AI,23,19.2
+anthropic,Anthropic,Research Scientist,10,8.3
+anthropic,Anthropic,Data Scientist,4,3.3
+anthropic,Anthropic,Machine Learning Engineer,4,3.3
+anthropic,Anthropic,Data Engineer,1,0.8
+bjakcareer,Bjakcareer,Other AI/Data,760,86.5
+bjakcareer,Bjakcareer,AI Engineer,119,13.5
+databricks,Databricks,AI Engineer,28,30.1
+databricks,Databricks,Other AI/Data,25,26.9
+databricks,Databricks,Machine Learning Engineer,13,14.0
+databricks,Databricks,Non-AI,12,12.9
+databricks,Databricks,Generative AI Engineer,10,10.8
+databricks,Databricks,Data Scientist,5,5.4
+lilt-production,Lilt Production,Other AI/Data,78,82.1
+lilt-production,Lilt Production,AI Engineer,17,17.9
+openai,Openai,AI Engineer,83,56.5
+openai,Openai,Other AI/Data,41,27.9
+openai,Openai,Data Scientist,13,8.8
+openai,Openai,Machine Learning Engineer,6,4.1
+openai,Openai,Non-AI,2,1.4
+openai,Openai,Research Scientist,2,1.4
+speechify,Speechify,AI Engineer,246,100.0
+tsmg,Tsmg,Other AI/Data,116,86.6
+tsmg,Tsmg,AI Engineer,18,13.4
+weloglobal,Weloglobal,Other AI/Data,152,95.6
+weloglobal,Weloglobal,AI Engineer,7,4.4

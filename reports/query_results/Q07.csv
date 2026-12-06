@@ -1,0 +1,46 @@
+﻿role_category,skill_rank,skill,n_postings,n_role_postings,pct_of_role_postings
+AI Engineer,1,Python,2412,4799,50.3
+AI Engineer,2,LLM,2239,4799,46.7
+AI Engineer,3,Machine Learning,1832,4799,38.2
+AI Engineer,4,AWS,1043,4799,21.7
+AI Engineer,5,RAG,911,4799,19.0
+Computer Vision Engineer,1,Computer Vision,122,144,84.7
+Computer Vision Engineer,2,Python,98,144,68.1
+Computer Vision Engineer,3,Machine Learning,84,144,58.3
+Computer Vision Engineer,4,C++,81,144,56.3
+Computer Vision Engineer,5,PyTorch,54,144,37.5
+Data Engineer,1,SQL,1255,1742,72.0
+Data Engineer,2,Python,1246,1742,71.5
+Data Engineer,3,AWS,739,1742,42.4
+Data Engineer,4,Spark,544,1742,31.2
+Data Engineer,5,Machine Learning,515,1742,29.6
+Data Scientist,1,Python,929,1162,79.9
+Data Scientist,2,Machine Learning,821,1162,70.7
+Data Scientist,3,SQL,719,1162,61.9
+Data Scientist,4,LLM,261,1162,22.5
+Data Scientist,5,AWS,186,1162,16.0
+Deep Learning Engineer,1,Deep Learning,25,28,89.3
+Deep Learning Engineer,2,Python,21,28,75.0
+Deep Learning Engineer,3,Machine Learning,18,28,64.3
+Deep Learning Engineer,4,Computer Vision,17,28,60.7
+Deep Learning Engineer,5,PyTorch,16,28,57.1
+Generative AI Engineer,1,LLM,473,691,68.5
+Generative AI Engineer,2,Python,442,691,64.0
+Generative AI Engineer,3,Machine Learning,341,691,49.3
+Generative AI Engineer,4,AWS,222,691,32.1
+Generative AI Engineer,5,RAG,212,691,30.7
+Machine Learning Engineer,1,Machine Learning,1749,1831,95.5
+Machine Learning Engineer,2,Python,1276,1831,69.7
+Machine Learning Engineer,3,PyTorch,825,1831,45.1
+Machine Learning Engineer,4,LLM,745,1831,40.7
+Machine Learning Engineer,5,AWS,538,1831,29.4
+NLP Engineer,1,LLM,18,27,66.7
+NLP Engineer,2,Python,15,27,55.6
+NLP Engineer,3,Machine Learning,14,27,51.9
+NLP Engineer,4,NLP,14,27,51.9
+NLP Engineer,5,AWS,11,27,40.7
+Research Scientist,1,Machine Learning,424,536,79.1
+Research Scientist,2,Python,322,536,60.1
+Research Scientist,3,PyTorch,279,536,52.1
+Research Scientist,4,LLM,253,536,47.2
+Research Scientist,5,Deep Learning,186,536,34.7

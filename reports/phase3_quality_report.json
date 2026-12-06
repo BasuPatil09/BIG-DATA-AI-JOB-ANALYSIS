@@ -1,0 +1,285 @@
+{
+  "rows_raw": 295104,
+  "rows_final": 287579,
+  "duplicates_removed": 7525,
+  "rows_per_source": {
+    "greenhouse": 157589,
+    "ashby": 65024,
+    "lever": 43454,
+    "rippling": 16061,
+    "gem": 5451
+  },
+  "dates": {
+    "posted_valid": 270695,
+    "posted_missing_or_unparsable": 16061,
+    "posted_out_of_range": 823
+  },
+  "employment_type_std": {
+    "Unknown": 176444,
+    "Full-time": 93239,
+    "Part-time": 5842,
+    "Contract/Temporary": 5724,
+    "Other": 4588,
+    "Internship": 1742
+  },
+  "work_mode": {
+    "Onsite": 215713,
+    "Remote": 61466,
+    "Unknown": 7254,
+    "Hybrid": 3146
+  },
+  "has_description_by_source": {
+    "gem": {
+      "rows": 5451,
+      "with_description": 5020
+    },
+    "lever": {
+      "rows": 43454,
+      "with_description": 42649
+    },
+    "greenhouse": {
+      "rows": 157589,
+      "with_description": 157436
+    },
+    "ashby": {
+      "rows": 65024,
+      "with_description": 64947
+    },
+    "rippling": {
+      "rows": 16061,
+      "with_description": 0
+    }
+  },
+  "locations": {
+    "rows_with_location_text": 278545,
+    "country_resolved": 259479,
+    "country_coverage_pct": 93.16,
+    "region_only": 3013,
+    "unresolved": 16053,
+    "top_regions": {
+      "Global": 766,
+      "Europe": 623,
+      "Multiple": 378,
+      "Latin America": 328,
+      "EMEA": 320,
+      "North America": 247,
+      "Americas": 214,
+      "Asia-Pacific": 111,
+      "South America": 12,
+      "Middle East": 9
+    },
+    "resolved_by": {
+      "country_name": 101595,
+      "state": 100785,
+      "city_lookup": 57099
+    },
+    "top_countries": {
+      "United States": 176118,
+      "United Kingdom": 13505,
+      "Canada": 8304,
+      "India": 8231,
+      "Germany": 6866,
+      "France": 3446,
+      "Singapore": 2698,
+      "Brazil": 2650,
+      "Spain": 2446,
+      "Australia": 2287,
+      "Japan": 1968,
+      "Netherlands": 1871,
+      "Mexico": 1831,
+      "Poland": 1553,
+      "South Korea": 1470,
+      "Philippines": 1309,
+      "Italy": 1232,
+      "Ireland": 1201,
+      "China": 1045,
+      "Sweden": 1037,
+      "Israel": 957,
+      "Switzerland": 940,
+      "Hong Kong": 920,
+      "Taiwan": 891,
+      "Colombia": 882
+    },
+    "top_unmapped": {
+      "Atwell": 51,
+      "In-Home": 49,
+      "Field": 47,
+      "Show Unit/Traveling Show": 38,
+      "Federal Services Division": 38,
+      "Stuttgart Schockenriedstr. 17": 31,
+      "San Francisco or Palo Alto": 26,
+      "All France (remote)": 25,
+      "Woburn": 24,
+      "United States & Canada": 24,
+      "Any/Tous les studios": 23,
+      "Any TEGNA Station Location ": 23,
+      "Washington State": 23,
+      "AU: Melbourne: (260 Burwood Rd)": 22,
+      "APAC-C1": 22,
+      "CAN: Vancouver (333 Seymour St)": 22,
+      "Kfar Saba": 22,
+      "Bourbourg, Hauts-de-France": 22,
+      "NEOWIZ": 22,
+      "z-Test & Templates Only": 22,
+      "TLV": 21,
+      "Strava SF": 21,
+      "Remote Position": 21,
+      "Avenida del Euro n. 2 -  03114 Alicante": 21,
+      "Frisco, TX: Preston Rd/Lebanon Rd": 21,
+      "MO - Moscow Mills": 21,
+      "Elmshorn, Schleswig-Holstein ": 21,
+      "AU: Sydney (45 Clarence St)": 20,
+      "National Travel": 20,
+      "Addison, TX: Commercial Dr/Belt Line Rd": 20,
+      "Perry Weather Office": 20,
+      "Any NISC Location": 20,
+      "London UK": 19,
+      "Hurst, TX: NE Loop 820/Glenview Dr.": 19,
+      "Cypress, TX: Grand Pkwy/FM 529 (Elyson)": 19,
+      "Springville, UT: S 950 W": 19,
+      "Chandler: N Dobson Rd / W Warner Rd": 19,
+      "GB-London": 19,
+      "Queen Creek, AZ: Signal Butte Rd / E Queen Creek Rd": 19,
+      "Ebene": 19
+    }
+  },
+  "roles": {
+    "role_category": {
+      "Non-AI": 270854,
+      "Other AI/Data": 5402,
+      "AI Engineer": 4907,
+      "Machine Learning Engineer": 1880,
+      "Data Engineer": 1816,
+      "Data Scientist": 1256,
+      "Generative AI Engineer": 717,
+      "Research Scientist": 545,
+      "Computer Vision Engineer": 147,
+      "Deep Learning Engineer": 28,
+      "NLP Engineer": 27
+    },
+    "is_ai_title": 14738,
+    "is_ai_job": 16359
+  },
+  "experience": {
+    "level": {
+      "Unspecified": 95122,
+      "Senior": 84716,
+      "Mid": 48705,
+      "Junior": 30185,
+      "Executive": 19970,
+      "Entry": 8881
+    },
+    "source": {
+      "title": 144950,
+      "none": 95122,
+      "years_in_description": 47507
+    }
+  },
+  "skills": {
+    "postings_with_description": 270052,
+    "postings_with_at_least_one_skill": 134418,
+    "top_skills": {
+      "Artificial Intelligence": 115263,
+      "Python": 34551,
+      "Machine Learning": 22646,
+      "AWS": 19543,
+      "SQL": 18110,
+      "LLM": 15856,
+      "Kubernetes": 12159,
+      "GCP": 11312,
+      "Azure": 10624,
+      "C++": 8503,
+      "Java": 7870,
+      "Generative AI": 7155,
+      "Docker": 6972,
+      "Computer Vision": 4557,
+      "Spark": 4330,
+      "Kafka": 3702,
+      "RAG": 3336,
+      "PyTorch": 3140,
+      "Deep Learning": 2168,
+      "MLOps": 1606,
+      "TensorFlow": 1522,
+      "NLP": 1453,
+      "Scala": 1239,
+      "Pandas": 997,
+      "NumPy": 713
+    }
+  },
+  "salary": {
+    "status": {
+      "no_salary": 247316,
+      "valid": 39098,
+      "ambiguous_period": 412,
+      "invalid_range": 340,
+      "out_of_bounds": 196,
+      "unsupported_currency": 164,
+      "excluded_period": 53
+    },
+    "valid_rows": 39098,
+    "valid_by_source_and_period_source": [
+      {
+        "source": "ashby",
+        "period_source": "inferred",
+        "rows": 23307
+      },
+      {
+        "source": "lever",
+        "period_source": "explicit",
+        "rows": 15791
+      }
+    ],
+    "valid_by_currency": {
+      "USD": 35694,
+      "EUR": 1748,
+      "GBP": 738,
+      "CAD": 687,
+      "PLN": 38,
+      "INR": 32,
+      "MXN": 30,
+      "MYR": 30,
+      "JPY": 25,
+      "CNY": 21,
+      "SGD": 14,
+      "AUD": 11,
+      "CZK": 10,
+      "HKD": 6,
+      "NZD": 4
+    },
+    "annual_usd_mid_quantiles_p05_p25_p50_p75_p95": [
+      40560,
+      80000,
+      145000,
+      200000,
+      300000
+    ],
+    "note": "Sanity check only - not an analytical result."
+  },
+  "timings_seconds": {
+    "spark_startup": 4.0,
+    "transform": 127.8,
+    "quality_report": 23.3,
+    "write": 7.4,
+    "verify": 1.6
+  },
+  "verification": {
+    "job_postings": {
+      "path": "hdfs://localhost:9000/ai-job-analytics/processed/job_postings",
+      "rows_expected": 287579,
+      "rows_found": 287579,
+      "rows_match": true,
+      "missing_columns": [],
+      "bytes": 48479829,
+      "ok": true
+    },
+    "job_skills": {
+      "path": "hdfs://localhost:9000/ai-job-analytics/processed/job_skills",
+      "rows_expected": 320416,
+      "rows_found": 320416,
+      "rows_match": true,
+      "missing_columns": [],
+      "bytes": 5630493,
+      "ok": true
+    }
+  }
+}

@@ -1,0 +1,156 @@
+alias,country,kind
+alabama,United States,name
+al,United States,code
+alaska,United States,name
+ak,United States,code
+arizona,United States,name
+az,United States,code
+arkansas,United States,name
+ar,United States,code
+california,United States,name
+ca,United States,code
+colorado,United States,name
+co,United States,code
+connecticut,United States,name
+ct,United States,code
+delaware,United States,name
+de,United States,code
+florida,United States,name
+fl,United States,code
+georgia,United States,name
+ga,United States,code
+hawaii,United States,name
+hi,United States,code
+idaho,United States,name
+id,United States,code
+illinois,United States,name
+il,United States,code
+indiana,United States,name
+in,United States,code
+iowa,United States,name
+ia,United States,code
+kansas,United States,name
+ks,United States,code
+kentucky,United States,name
+ky,United States,code
+louisiana,United States,name
+la,United States,code
+maine,United States,name
+me,United States,code
+maryland,United States,name
+md,United States,code
+massachusetts,United States,name
+ma,United States,code
+michigan,United States,name
+mi,United States,code
+minnesota,United States,name
+mn,United States,code
+mississippi,United States,name
+ms,United States,code
+missouri,United States,name
+mo,United States,code
+montana,United States,name
+mt,United States,code
+nebraska,United States,name
+ne,United States,code
+nevada,United States,name
+nv,United States,code
+new hampshire,United States,name
+nh,United States,code
+new jersey,United States,name
+nj,United States,code
+new mexico,United States,name
+nm,United States,code
+new york,United States,name
+ny,United States,code
+north carolina,United States,name
+nc,United States,code
+north dakota,United States,name
+nd,United States,code
+ohio,United States,name
+oh,United States,code
+oklahoma,United States,name
+ok,United States,code
+oregon,United States,name
+or,United States,code
+pennsylvania,United States,name
+pa,United States,code
+rhode island,United States,name
+ri,United States,code
+south carolina,United States,name
+sc,United States,code
+south dakota,United States,name
+sd,United States,code
+tennessee,United States,name
+tn,United States,code
+texas,United States,name
+tx,United States,code
+utah,United States,name
+ut,United States,code
+vermont,United States,name
+vt,United States,code
+virginia,United States,name
+va,United States,code
+washington,United States,name
+wa,United States,code
+west virginia,United States,name
+wv,United States,code
+wisconsin,United States,name
+wi,United States,code
+wyoming,United States,name
+wy,United States,code
+district of columbia,United States,name
+dc,United States,code
+alberta,Canada,name
+ab,Canada,code
+british columbia,Canada,name
+bc,Canada,code
+manitoba,Canada,name
+mb,Canada,code
+new brunswick,Canada,name
+nb,Canada,code
+newfoundland and labrador,Canada,name
+nl,Canada,code
+nova scotia,Canada,name
+ns,Canada,code
+northwest territories,Canada,name
+nt,Canada,code
+nunavut,Canada,name
+nu,Canada,code
+ontario,Canada,name
+on,Canada,code
+prince edward island,Canada,name
+pe,Canada,code
+quebec,Canada,name
+qc,Canada,code
+saskatchewan,Canada,name
+sk,Canada,code
+yukon,Canada,name
+yt,Canada,code
+new south wales,Australia,name
+nsw,Australia,code
+queensland,Australia,name
+qld,Australia,code
+tasmania,Australia,name
+tas,Australia,code
+australian capital territory,Australia,name
+act,Australia,code
+western australia,Australia,name
+south australia,Australia,name
+northern territory,Australia,name
+maharashtra,India,name
+karnataka,India,name
+tamil nadu,India,name
+telangana,India,name
+haryana,India,name
+gujarat,India,name
+kerala,India,name
+west bengal,India,name
+uttar pradesh,India,name
+rajasthan,India,name
+madhya pradesh,India,name
+andhra pradesh,India,name
+punjab,India,name
+odisha,India,name
+goa,India,name
+bihar,India,name

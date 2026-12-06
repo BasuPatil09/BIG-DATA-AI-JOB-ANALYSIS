@@ -1,0 +1,22 @@
+{
+  "started": "2026-12-05T14:22:02",
+  "finished": "2026-12-05T14:23:13",
+  "python": "3.12.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "stages": [
+    {
+      "stage": "queries",
+      "status": "ok",
+      "seconds": 50.8,
+      "exit_code": 0
+    },
+    {
+      "stage": "dashboard",
+      "status": "ok",
+      "seconds": 19.4,
+      "exit_code": 0
+    }
+  ],
+  "total_seconds": 70.2,
+  "result": "PASS"
+}

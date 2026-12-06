@@ -1,0 +1,16 @@
+﻿company_id,company_name,n_valid_salaries,avg_salary_usd,median_salary_usd
+arootah,Arootah,42,478886.0,520000.0
+portagepointpartners,Portagepointpartners,20,504875.0,367500.0
+aaru,Aaru,20,346250.0,352500.0
+openai,Openai,657,314713.0,307500.0
+lambda,Lambda,97,277595.0,288000.0
+openai-deployment-company,Openai Deployment Company,29,264943.0,285000.0
+wispr-flow,Wispr Flow,30,261333.0,285000.0
+wayve,Wayve,68,281832.0,284925.0
+10xteam,10xteam,129,285268.0,282758.0
+ifm-us,Ifm Us,31,232442.0,275000.0
+twenty,Twenty,47,264191.0,275000.0
+trustly,Trustly,27,241818.0,273000.0
+suno,Suno,61,245135.0,260200.0
+lightfield,Lightfield,20,253000.0,260000.0
+sierra,Sierra,159,257575.0,258685.0

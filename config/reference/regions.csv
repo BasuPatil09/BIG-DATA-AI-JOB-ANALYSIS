@@ -1,0 +1,40 @@
+alias,region
+africa,Africa
+all,Multiple
+all locations,Multiple
+amer,Americas
+americas,Americas
+anywhere in the world,Global
+apac,Asia-Pacific
+asia,Asia-Pacific
+asia pacific,Asia-Pacific
+asia-pacific,Asia-Pacific
+benelux,Europe
+dach,Europe
+distributed,Multiple
+eastern europe,Europe
+emea,EMEA
+eu,Europe
+europe,Europe
+"europe, middle east and africa",EMEA
+european union,Europe
+global,Global
+globally,Global
+international,Global
+latam,Latin America
+latin america,Latin America
+mena,Middle East
+middle east,Middle East
+multiple,Multiple
+multiple locations,Multiple
+nationwide,Multiple
+nordics,Europe
+north america,North America
+north and south america,Americas
+south america,South America
+various,Multiple
+various locations,Multiple
+western europe,Europe
+world wide,Global
+world-wide,Global
+worldwide,Global

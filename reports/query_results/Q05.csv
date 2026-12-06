@@ -1,0 +1,103 @@
+﻿posted_month,role_category,n_postings,month_total,pct_of_month_postings
+2025-12-01,AI Engineer,36,2230,1.614
+2025-12-01,Machine Learning Engineer,27,2230,1.211
+2025-12-01,Data Engineer,14,2230,0.628
+2025-12-01,Research Scientist,12,2230,0.538
+2025-12-01,Data Scientist,12,2230,0.538
+2025-12-01,Generative AI Engineer,6,2230,0.269
+2025-12-01,Deep Learning Engineer,4,2230,0.179
+2025-12-01,Computer Vision Engineer,3,2230,0.135
+2025-12-01,NLP Engineer,1,2230,0.045
+2026-01-01,AI Engineer,84,3748,2.241
+2026-01-01,Machine Learning Engineer,34,3748,0.907
+2026-01-01,Data Engineer,27,3748,0.72
+2026-01-01,Data Scientist,21,3748,0.56
+2026-01-01,Generative AI Engineer,16,3748,0.427
+2026-01-01,Research Scientist,14,3748,0.374
+2026-01-01,Computer Vision Engineer,4,3748,0.107
+2026-01-01,NLP Engineer,1,3748,0.027
+2026-02-01,AI Engineer,98,4054,2.417
+2026-02-01,Machine Learning Engineer,45,4054,1.11
+2026-02-01,Data Engineer,30,4054,0.74
+2026-02-01,Data Scientist,23,4054,0.567
+2026-02-01,Research Scientist,18,4054,0.444
+2026-02-01,Generative AI Engineer,16,4054,0.395
+2026-02-01,Computer Vision Engineer,4,4054,0.099
+2026-02-01,NLP Engineer,1,4054,0.025
+2026-03-01,AI Engineer,131,5835,2.245
+2026-03-01,Machine Learning Engineer,67,5835,1.148
+2026-03-01,Data Engineer,39,5835,0.668
+2026-03-01,Generative AI Engineer,26,5835,0.446
+2026-03-01,Data Scientist,25,5835,0.428
+2026-03-01,Research Scientist,22,5835,0.377
+2026-03-01,NLP Engineer,1,5835,0.017
+2026-03-01,Computer Vision Engineer,1,5835,0.017
+2026-04-01,AI Engineer,143,6950,2.058
+2026-04-01,Machine Learning Engineer,85,6950,1.223
+2026-04-01,Data Scientist,47,6950,0.676
+2026-04-01,Data Engineer,44,6950,0.633
+2026-04-01,Research Scientist,21,6950,0.302
+2026-04-01,Generative AI Engineer,20,6950,0.288
+2026-04-01,Computer Vision Engineer,4,6950,0.058
+2026-04-01,Deep Learning Engineer,1,6950,0.014
+2026-05-01,AI Engineer,174,7230,2.407
+2026-05-01,Machine Learning Engineer,80,7230,1.107
+2026-05-01,Data Engineer,45,7230,0.622
+2026-05-01,Data Scientist,40,7230,0.553
+2026-05-01,Generative AI Engineer,33,7230,0.456
+2026-05-01,Research Scientist,24,7230,0.332
+2026-05-01,Computer Vision Engineer,8,7230,0.111
+2026-05-01,Deep Learning Engineer,4,7230,0.055
+2026-06-01,AI Engineer,231,10385,2.224
+2026-06-01,Machine Learning Engineer,129,10385,1.242
+2026-06-01,Data Engineer,73,10385,0.703
+2026-06-01,Data Scientist,60,10385,0.578
+2026-06-01,Generative AI Engineer,41,10385,0.395
+2026-06-01,Research Scientist,36,10385,0.347
+2026-06-01,Computer Vision Engineer,7,10385,0.067
+2026-06-01,NLP Engineer,2,10385,0.019
+2026-07-01,AI Engineer,311,15485,2.008
+2026-07-01,Machine Learning Engineer,126,15485,0.814
+2026-07-01,Data Engineer,113,15485,0.73
+2026-07-01,Data Scientist,77,15485,0.497
+2026-07-01,Generative AI Engineer,52,15485,0.336
+2026-07-01,Research Scientist,47,15485,0.304
+2026-07-01,Computer Vision Engineer,10,15485,0.065
+2026-07-01,Deep Learning Engineer,9,15485,0.058
+2026-07-01,NLP Engineer,5,15485,0.032
+2026-08-01,AI Engineer,338,21945,1.54
+2026-08-01,Machine Learning Engineer,165,21945,0.752
+2026-08-01,Data Engineer,147,21945,0.67
+2026-08-01,Data Scientist,118,21945,0.538
+2026-08-01,Generative AI Engineer,46,21945,0.21
+2026-08-01,Research Scientist,44,21945,0.201
+2026-08-01,Computer Vision Engineer,8,21945,0.036
+2026-08-01,NLP Engineer,2,21945,0.009
+2026-08-01,Deep Learning Engineer,1,21945,0.005
+2026-09-01,AI Engineer,546,32738,1.668
+2026-09-01,Data Engineer,246,32738,0.751
+2026-09-01,Machine Learning Engineer,242,32738,0.739
+2026-09-01,Data Scientist,165,32738,0.504
+2026-09-01,Generative AI Engineer,77,32738,0.235
+2026-09-01,Research Scientist,56,32738,0.171
+2026-09-01,Computer Vision Engineer,26,32738,0.079
+2026-09-01,NLP Engineer,2,32738,0.006
+2026-09-01,Deep Learning Engineer,2,32738,0.006
+2026-10-01,AI Engineer,1011,57469,1.759
+2026-10-01,Data Engineer,411,57469,0.715
+2026-10-01,Machine Learning Engineer,339,57469,0.59
+2026-10-01,Data Scientist,248,57469,0.432
+2026-10-01,Generative AI Engineer,149,57469,0.259
+2026-10-01,Research Scientist,62,57469,0.108
+2026-10-01,Computer Vision Engineer,39,57469,0.068
+2026-10-01,NLP Engineer,7,57469,0.012
+2026-10-01,Deep Learning Engineer,3,57469,0.005
+2026-11-01,AI Engineer,968,72773,1.33
+2026-11-01,Data Engineer,405,72773,0.557
+2026-11-01,Machine Learning Engineer,273,72773,0.375
+2026-11-01,Data Scientist,214,72773,0.294
+2026-11-01,Generative AI Engineer,149,72773,0.205
+2026-11-01,Research Scientist,74,72773,0.102
+2026-11-01,Computer Vision Engineer,15,72773,0.021
+2026-11-01,Deep Learning Engineer,2,72773,0.003
+2026-11-01,NLP Engineer,1,72773,0.001

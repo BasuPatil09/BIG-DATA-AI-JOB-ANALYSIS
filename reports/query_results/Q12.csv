@@ -1,0 +1,12 @@
+﻿experience_level,job_type,n_valid_salaries,avg_salary_usd,median_salary_usd
+Entry,Other job,755,63975.0,56160.0
+Junior,AI job,120,165967.0,157500.0
+Junior,Other job,2961,99559.0,85000.0
+Mid,AI job,320,187672.0,187500.0
+Mid,Other job,6645,144615.0,137500.0
+Senior,AI job,1051,221585.0,215000.0
+Senior,Other job,10753,186040.0,184416.0
+Executive,AI job,92,267134.0,260000.0
+Executive,Other job,2557,223390.0,213075.0
+Unspecified,AI job,685,205174.0,200000.0
+Unspecified,Other job,13130,116647.0,90480.0

@@ -1,0 +1,26 @@
+﻿experience_level,skill_rank,skill,n_postings,n_level_postings,pct_of_level_postings
+Entry,1,Python,1728,8566,20.2
+Entry,2,Machine Learning,830,8566,9.7
+Entry,3,C++,664,8566,7.8
+Entry,4,SQL,592,8566,6.9
+Entry,5,LLM,495,8566,5.8
+Junior,1,Python,2705,29376,9.2
+Junior,2,SQL,1821,29376,6.2
+Junior,3,Machine Learning,1235,29376,4.2
+Junior,4,AWS,946,29376,3.2
+Junior,5,LLM,856,29376,2.9
+Mid,1,Python,4294,46688,9.2
+Mid,2,SQL,3223,46688,6.9
+Mid,3,Machine Learning,3153,46688,6.8
+Mid,4,AWS,2723,46688,5.8
+Mid,5,LLM,2269,46688,4.9
+Senior,1,Python,18442,81771,22.6
+Senior,2,AWS,11999,81771,14.7
+Senior,3,Machine Learning,11832,81771,14.5
+Senior,4,SQL,8968,81771,11.0
+Senior,5,LLM,8147,81771,10.0
+Executive,1,Machine Learning,1316,19000,6.9
+Executive,2,LLM,774,19000,4.1
+Executive,3,SQL,728,19000,3.8
+Executive,4,Generative AI,649,19000,3.4
+Executive,5,AWS,635,19000,3.3

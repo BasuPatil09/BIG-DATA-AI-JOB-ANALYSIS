@@ -1,0 +1,62 @@
+﻿country,role_category,n_postings,pct_within_country_target_roles
+Brazil,AI Engineer,69,44.2
+Brazil,Data Engineer,38,24.4
+Brazil,Data Scientist,20,12.8
+Brazil,Machine Learning Engineer,16,10.3
+Brazil,Generative AI Engineer,9,5.8
+Brazil,Research Scientist,4,2.6
+Canada,AI Engineer,203,42.7
+Canada,Machine Learning Engineer,87,18.3
+Canada,Data Engineer,73,15.4
+Canada,Data Scientist,49,10.3
+Canada,Generative AI Engineer,44,9.3
+Canada,Research Scientist,12,2.5
+Canada,Computer Vision Engineer,5,1.1
+Canada,NLP Engineer,2,0.4
+France,AI Engineer,113,42.5
+France,Data Engineer,53,19.9
+France,Machine Learning Engineer,37,13.9
+France,Generative AI Engineer,21,7.9
+France,Data Scientist,20,7.5
+France,Research Scientist,14,5.3
+France,Deep Learning Engineer,4,1.5
+France,Computer Vision Engineer,4,1.5
+Germany,AI Engineer,147,51.4
+Germany,Data Engineer,36,12.6
+Germany,Machine Learning Engineer,29,10.1
+Germany,Generative AI Engineer,25,8.7
+Germany,Data Scientist,25,8.7
+Germany,Research Scientist,15,5.2
+Germany,Computer Vision Engineer,9,3.1
+India,AI Engineer,269,42.2
+India,Data Engineer,150,23.5
+India,Machine Learning Engineer,80,12.5
+India,Generative AI Engineer,65,10.2
+India,Data Scientist,52,8.2
+India,Research Scientist,15,2.4
+India,Computer Vision Engineer,4,0.6
+India,NLP Engineer,3,0.5
+Singapore,AI Engineer,81,44.5
+Singapore,Data Scientist,32,17.6
+Singapore,Data Engineer,26,14.3
+Singapore,Machine Learning Engineer,21,11.5
+Singapore,Generative AI Engineer,15,8.2
+Singapore,Research Scientist,5,2.7
+Singapore,Computer Vision Engineer,2,1.1
+United Kingdom,AI Engineer,234,35.8
+United Kingdom,Machine Learning Engineer,143,21.9
+United Kingdom,Data Engineer,94,14.4
+United Kingdom,Data Scientist,86,13.2
+United Kingdom,Research Scientist,50,7.7
+United Kingdom,Generative AI Engineer,37,5.7
+United Kingdom,Computer Vision Engineer,6,0.9
+United Kingdom,Deep Learning Engineer,3,0.5
+United States,AI Engineer,2046,38.1
+United States,Machine Learning Engineer,1113,20.7
+United States,Data Engineer,774,14.4
+United States,Data Scientist,687,12.8
+United States,Research Scientist,322,6.0
+United States,Generative AI Engineer,320,6.0
+United States,Computer Vision Engineer,83,1.5
+United States,NLP Engineer,13,0.2
+United States,Deep Learning Engineer,13,0.2

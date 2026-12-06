@@ -1,0 +1,10 @@
+﻿skill,n_postings,n_in_ai_jobs,pct_of_postings_with_description,note
+Artificial Intelligence,115263,14841,42.68,generic term (includes boilerplate)
+Machine Learning,22646,8302,8.39,specific technology
+LLM,15856,6717,5.87,specific technology
+Generative AI,7155,2810,2.65,specific technology
+Computer Vision,4557,988,1.69,specific technology
+RAG,3336,2390,1.24,specific technology
+Deep Learning,2168,1538,0.8,specific technology
+MLOps,1606,1223,0.59,specific technology
+NLP,1453,1039,0.54,specific technology

@@ -1,0 +1,11 @@
+dataset:
+  hf_repo_id: edwarddgao/open-apply-jobs
+  snapshot_date: "2026-11-24"
+  sources: [greenhouse, lever, ashby, rippling, gem]
+
+paths:
+  raw_dir: data/raw
+  staging_dir: data/staging
+  processed_dir: data/processed
+  reports_dir: reports
+
